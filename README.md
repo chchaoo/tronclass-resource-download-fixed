@@ -12,7 +12,7 @@
 
 ## 使用
 
-1. 安装并启用 [Tampermonkey](https://www.tampermonkey.net/)。
+1. 安装并启用 [Tampermonkey](https://www.tampermonkey.net/)。（chrome浏览器需要在Tampermonkey的扩展选项中打开“允许用户脚本”，方可允许Tampermonkey运行油猴脚本）
 2. 点击上方“安装脚本”，确认安装；若只显示代码，在油猴中新建脚本并粘贴保存。
 3. 登录畅课平台，打开课件详情页，点击附件旁的“下载”。
 
