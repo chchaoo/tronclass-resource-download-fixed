@@ -31,4 +31,4 @@ node --test verify.cjs
 
 基于 [BobLiu 的原项目](https://greasyfork.org/zh-CN/scripts/518886-畅课平台资源下载)（[GitHub](https://github.com/BobLiu0518/TronClass-Resource-Download)）修复按钮不显示等问题。
 
-[MIT License](LICENSE) · 保留 BobLiu 原始版权声明，修改部分由 chchaoo 维护。
+本仓库分发的修改版采用 [AGPL-3.0](LICENSE)。BobLiu 的原始代码继续适用其原有的 [MIT 许可](licenses/upstream-mit.txt)，并保留原始版权声明。
